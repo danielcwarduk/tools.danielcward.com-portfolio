@@ -15,7 +15,7 @@ Browser verification: create `verification-results/`, launch the production prev
 
 ## Hosting
 
-`.openai/hosting.json` stores the Sites identity and static output directory. Reuse that project ID for future updates. Source is synchronized through the Sites workflow helper; production deployments use a saved source version and matching build archive. The custom hostname requires the DNS routing and ownership-validation records returned by the hosting provider.
+This site is configured as a Cloudflare Workers Static Assets project. Build the site with `npm run build`; Wrangler serves the generated files from `dist` as configured in `wrangler.toml`. For a manual deployment, authenticate Wrangler and run `npm run build` followed by `npx wrangler deploy`. Connect `tools.danielcward.com` to the deployed Worker in Cloudflare and follow the DNS instructions there.
 
 The original local editor remains in `/Users/clark/dev-projects/mermaid`; this project is the source for the hosted website.
 
